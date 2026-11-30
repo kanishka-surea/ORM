@@ -31,6 +31,7 @@ Execute Django admin and create details for 10 books
 ## OUTPUT
 
 Include the screenshot of your admin page.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d80e16d-22c4-4942-aa6a-4ac3ce86184a" />
 
 
 ## RESULT
